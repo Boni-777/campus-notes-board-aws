@@ -55,20 +55,26 @@ The application reads settings from `/etc/notes/notes.env` (owned by `notes`, pe
 
 ## 7. Evidence
 
-**Working Application:**
-![App Working](screenshots/09_app_working.png)
+**1. Account Safety & Budget:**
+![Budget](screenshots/aws_budget.png)
 
-**Private S3 Bucket (403 Forbidden):**
-![S3 403](screenshots/10_s3_403.png)
+**2. Working Application:**
+![App Working](screenshots/cloud_alarm_recovered.jpg)
 
-**CloudWatch Alarm Triggered:**
-![CloudWatch Alarm](screenshots/10_cloudwatch_alarm.png)
+**3. Private S3 Bucket (403 Forbidden):**
+![S3 403](screenshots/break_s3_app_error.jpg)
 
-**CloudTrail Event (RunInstances):**
-![CloudTrail Event](screenshots/14_cloudtrail_event.png)
+**4. CloudWatch Alarm Triggered:**
+![CloudWatch Alarm](screenshots/cloudwatch_alarm.jpg)
 
-**Troubleshooting (Database Fault):**
-![DB Fault](screenshots/15_break_db.png)
+**5. Troubleshooting (Database Fault):**
+![DB Fault](screenshots/break_db_error.jpg)
+
+**6. IAM Least Privilege Policy:**
+![IAM Policy](screenshots/iam_policy.jpg)
+
+**7. S3 UUID Object Keys:**
+![S3 UUIDs](screenshots/s3_uuid.jpg)
 
 ## 8. Known limitations, cost and cleanup
 
