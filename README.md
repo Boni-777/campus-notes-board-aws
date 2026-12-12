@@ -59,7 +59,7 @@ The application reads settings from `/etc/notes/notes.env` (owned by `notes`, pe
 ![Budget](screenshots/aws_budget.png)
 
 **2. Working Application:**
-![App Working](screenshots/App_Working.png)
+![App Working](screenshots/app_working.png)
 
 **3. Private S3 Bucket (403 Forbidden):**
 ![S3 403](screenshots/break_s3_app_error.jpg)
